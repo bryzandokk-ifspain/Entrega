@@ -1,0 +1,7 @@
+{
+  "name": "entrega",
+  "version": "1.0.0",
+  "description": "Modifies your files or .zip and returns them with a short message, no filler.",
+  "author": { "name": "YOUR_NAME" },
+  "license": "MIT"
+}
