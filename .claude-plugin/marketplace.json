@@ -1,0 +1,7 @@
+{
+  "name": "entrega-marketplace",
+  "owner": { "name": "YOUR_NAME" },
+  "plugins": [
+    { "name": "entrega", "source": "./", "description": "Delivery of modified files with no filler." }
+  ]
+}
